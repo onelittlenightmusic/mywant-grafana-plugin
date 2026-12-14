@@ -13,6 +13,11 @@ wantType:
     version: '1.0'
     category: monitoring
     pattern: independent
+  # What it says when someone stands on it (see want-type-spec: voice).
+  voice:
+    locale: en
+    lines:
+      - I show a Grafana panel
 
   state:
     - name: grafana_base_url
